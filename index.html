@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>꿀템 링크 모음</title>
+  <meta name="description" content="영상 속 제품, 키워드 검색으로 바로 찾는 링크 모음" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #111827;
+      --naver: #03c75a;
+      --naver-dark: #02a94c;
+      --coupang: #e60023;
+      --coupang-dark: #c4001d;
+      --pill-bg: #eef2ff;
+      --pill-text: #3730a3;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      padding-bottom: 48px;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 246, 248, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 16px 12px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .count-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #e5e7eb;
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .subtitle {
+      margin: 4px 0 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-input {
+      width: 100%;
+      height: 44px;
+      border-radius: 12px;
+      border: 1.5px solid var(--line);
+      background: #fff;
+      padding: 0 38px 0 14px;
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      width: 28px;
+      height: 28px;
+      border: 0;
+      border-radius: 999px;
+      background: #e5e7eb;
+      color: #374151;
+      font-size: 16px;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+    }
+    .clear-btn.show { display: inline-flex; align-items: center; justify-content: center; }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 0 2px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: #374151;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .content { padding: 12px 16px 0; }
+    .disclosure {
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #4b5563;
+      background: #edf0f5;
+      border-radius: 10px;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 14px 2px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #374151;
+    }
+    .sec-head span.hint { font-weight: 500; color: var(--muted); font-size: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px;
+      margin-bottom: 10px;
+      box-shadow: 0 1px 2px rgba(17, 24, 39, 0.03);
+    }
+    .card.featured {
+      border: 1.5px solid #dbeafe;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 7px;
+    }
+    .cat-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #f3f4f6;
+      color: #374151;
+    }
+    .cat-tag.mamecome { background: #dbeafe; color: #1e40af; }
+    .cat-tag.beauty { background: #fce7f3; color: #9d174d; }
+    .cat-tag.food { background: #ffedd5; color: #9a3412; }
+    .cat-tag.living { background: #dcfce7; color: #166534; }
+    .sim-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: #6b7280;
+      background: #f3f4f6;
+      padding: 3px 7px;
+      border-radius: 6px;
+    }
+    .kw-btn {
+      border: 0;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .card-name {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      word-break: keep-all;
+    }
+    .card-sub {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .btn-row.single { grid-template-columns: 1fr; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      height: 42px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.08s, background 0.15s;
+      cursor: pointer;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn-naver { background: var(--naver); color: #fff; }
+    .btn-naver:hover { background: var(--naver-dark); }
+    .btn-coupang { background: var(--coupang); color: #fff; }
+    .btn-coupang:hover { background: var(--coupang-dark); }
+    .btn-outline {
+      background: #111827;
+      color: #fff;
+    }
+    .more-btn {
+      width: 100%;
+      height: 44px;
+      margin-top: 6px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      font-family: inherit;
+      color: #374151;
+      cursor: pointer;
+    }
+    .empty {
+      text-align: center;
+      padding: 42px 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .empty button {
+      margin-top: 12px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-family: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 11.5px;
+      color: #9ca3af;
+      line-height: 1.6;
+      padding: 0 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand-row">
+        <h1 class="title" id="siteTitle">꿀템 링크 모음</h1>
+        <span class="count-badge" id="totalBadge">불러오는 중</span>
+      </div>
+      <p class="subtitle" id="siteSubtitle">영상 속 제품, 키워드로 1초 만에 찾기</p>
+      <div class="search-box">
+        <input id="searchInput" class="search-input" type="search" placeholder="키워드·상품명 검색 (예: 바닥솔, 마미꼬미, 거름망)" autocomplete="off" />
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="검색어 지우기">×</button>
+      </div>
+      <nav class="tabs" id="tabs"></nav>
+    </header>
+
+    <main class="content">
+      <div class="disclosure">
+        이 페이지에는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받는 링크가 포함되어 있습니다.
+      </div>
+      <div id="featuredArea"></div>
+      <div id="itemsArea"></div>
+      <button id="moreBtn" class="more-btn" type="button" style="display:none;">상품 더 보기</button>
+    </main>
+
+    <footer>
+      <div id="updatedAt"></div>
+      <div>문의는 각 채널 댓글 또는 프로필 DM을 이용해 주세요.</div>
+    </footer>
+  </div>
+
+  <script>
+    const CAT_LABELS = {
+      all: "전체",
+      mamecome: "마미꼬미",
+      beauty: "K-뷰티",
+      food: "K-푸드·주방",
+      living: "K-리빙·살림"
+    };
+    const TAB_HEADERS = {
+      mamecome: ["마미꼬미 공식 링크 모음", "네이버 스마트스토어 & 쿠팡에서 바로 구매"],
+      beauty: ["K-뷰티 꿀템 링크 모음", "영상 속 뷰티 제품 키워드로 바로 찾기"],
+      food: ["K-푸드·주방 꿀템 모음", "영상 속 주방·간식 제품 바로 찾기"],
+      living: ["K-리빙·살림 꿀템 모음", "영상 속 살림·정리 제품 바로 찾기"]
+    };
+
+    const params = new URLSearchParams(location.search);
+    const srcChannel = (params.get("src") || "direct").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 24) || "direct";
+    let state = {
+      tab: CAT_LABELS[params.get("tab")] ? params.get("tab") : "all",
+      q: params.get("q") || "",
+      limit: 30,
+      data: { featured: [], items: [], counts: {} },
+      cfg: {}
+    };
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function buildNaverUrl(raw, id) {
+      try {
+        const u = new URL(raw);
+        u.searchParams.set("nt_source", "linkhub");
+        u.searchParams.set("nt_medium", srcChannel);
+        u.searchParams.set("nt_detail", id);
+        return u.toString();
+      } catch (_) {
+        return raw;
+      }
+    }
+
+    function trackClick(merchant, id, name, category) {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "outbound_click", {
+          merchant,
+          item_id: id,
+          item_name: name,
+          category,
+          src: srcChannel
+        });
+      }
+    }
+
+    function matchQuery(obj, q) {
+      if (!q) return true;
+      const needle = q.trim().toLowerCase();
+      if (!needle) return true;
+      const hay = [
+        obj.name,
+        obj.brand,
+        obj.subtitle,
+        obj.badge,
+        ...(obj.keywords || [])
+      ].filter(Boolean).join(" ").toLowerCase();
+      return needle.split(/\s+/).every(tok => hay.includes(tok));
+    }
+
+    function renderHeader() {
+      const h = TAB_HEADERS[state.tab];
+      document.getElementById("siteTitle").textContent = h ? h[0] : (state.cfg.site_title || "꿀템 링크 모음");
+      document.getElementById("siteSubtitle").textContent = h ? h[1] : (state.cfg.site_subtitle || "영상 속 제품, 키워드로 1초 만에 찾기");
+      const input = document.getElementById("searchInput");
+      if (input.value !== state.q) input.value = state.q;
+      document.getElementById("clearBtn").classList.toggle("show", Boolean(state.q));
+    }
+
+    function renderTabs() {
+      const counts = state.data.counts || {};
+      const order = ["all", "mamecome", "beauty", "food", "living"];
+      document.getElementById("tabs").innerHTML = order.map(k => {
+        const cnt = counts[k] ?? "";
+        const active = state.tab === k ? "active" : "";
+        return `<button class="tab ${active}" type="button" data-tab="${k}">${CAT_LABELS[k]}${cnt !== "" ? ` (${cnt})` : ""}</button>`;
+      }).join("");
+    }
+
+    function renderFeatured(fList) {
+      const box = document.getElementById("featuredArea");
+      if (!fList.length) {
+        box.innerHTML = "";
+        return;
+      }
+      const cards = fList.map(f => {
+        const naverHref = esc(buildNaverUrl(f.naver_url, f.id));
+        const coupangBtn = f.coupang_url
+          ? `<a class="btn btn-coupang" href="${esc(f.coupang_url)}" target="_blank" rel="noopener noreferrer sponsored" data-track="coupang|${esc(f.id)}|${esc(f.name)}|mamecome">쿠팡에서 보기</a>`
+          : "";
+        const rowCls = f.coupang_url ? "btn-row" : "btn-row single";
+        const kws = (f.keywords || []).slice(0, 4).map(k =>
+          `<button class="kw-btn" type="button" data-kw="${esc(k)}">#${esc(k)}</button>`
+        ).join("");
+        return `
+          <article class="card featured">
+            <div class="card-top">
+              <span class="cat-tag mamecome">${esc(f.badge || "마미꼬미")}</span>
+              ${kws}
+            </div>
+            <h2 class="card-name">${esc(f.name)}</h2>
+            <p class="card-sub">${esc(f.subtitle)}</p>
+            <div class="${rowCls}">
+              <a class="btn btn-naver" href="${naverHref}" target="_blank" rel="noopener noreferrer" data-track="naver|${esc(f.id)}|${esc(f.name)}|mamecome">네이버 스마트스토어</a>
+              ${coupangBtn}
+            </div>
+          </article>
+        `;
+      }).join("");
+      box.innerHTML = `
+        <div class="sec-head">
+          <span>🍼 마미꼬미 공식 제품</span>
+          <span class="hint">스마트스토어 · 쿠팡 선택</span>
+        </div>
+        ${cards}
+      `;
+    }
+
+    function renderItems(list) {
+      const box = document.getElementById("itemsArea");
+      const moreBtn = document.getElementById("moreBtn");
+      if (!list.length && (state.tab !== "all" && state.tab !== "mamecome" || state.q)) {
+        if (!document.getElementById("featuredArea").innerHTML) {
+          box.innerHTML = `
+            <div class="empty">
+              <div><strong>"${esc(state.q)}"</strong>에 맞는 상품이 아직 없어요.</div>
+              <button type="button" id="resetFilterBtn">전체 상품 보기</button>
+            </div>
+          `;
+        } else {
+          box.innerHTML = "";
+        }
+        moreBtn.style.display = "none";
+        return;
+      }
+      if (!list.length) {
+        box.innerHTML = "";
+        moreBtn.style.display = "none";
+        return;
+      }
+      const shown = state.q ? list : list.slice(0, state.limit);
+      const cards = shown.map(it => {
+        const kws = (it.keywords || []).map(k =>
+          `<button class="kw-btn" type="button" data-kw="${esc(k)}">#${esc(k)}</button>`
+        ).join("");
+        const sim = it.similar ? `<span class="sim-tag">비슷한 추천 제품</span>` : "";
+        const sub = it.brand ? `<p class="card-sub">브랜드: ${esc(it.brand)}</p>` : "";
+        return `
+          <article class="card">
+            <div class="card-top">
+              <span class="cat-tag ${esc(it.category)}">${esc(CAT_LABELS[it.category] || "꿀템")}</span>
+              ${kws}
+              ${sim}
+            </div>
+            <h2 class="card-name">${esc(it.name)}</h2>
+            ${sub}
+            <div class="btn-row single">
+              <a class="btn btn-coupang" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer sponsored" data-track="coupang|${esc(it.id)}|${esc(it.name)}|${esc(it.category)}">쿠팡에서 가격·후기 보기 →</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      box.innerHTML = `
+        <div class="sec-head">
+          <span>🛍️ 영상 속 쿠팡 꿀템 (${list.length}개)</span>
+          <span class="hint">최신 등록순</span>
+        </div>
+        ${cards}
+      `;
+      if (!state.q && list.length > state.limit) {
+        moreBtn.style.display = "block";
+        moreBtn.textContent = `상품 더 보기 (${shown.length} / ${list.length})`;
+      } else {
+        moreBtn.style.display = "none";
+      }
+    }
+
+    function render() {
+      renderHeader();
+      renderTabs();
+      const showFeatured = state.tab === "all" || state.tab === "mamecome" || Boolean(state.q);
+      const fList = showFeatured ? (state.data.featured || []).filter(f => matchQuery(f, state.q)) : [];
+      const iList = state.tab === "mamecome"
+        ? []
+        : (state.data.items || []).filter(it => (state.tab === "all" || it.category === state.tab) && matchQuery(it, state.q));
+      renderFeatured(fList);
+      renderItems(iList);
+      const shownTotal = (state.tab === "mamecome") ? fList.length : (fList.length + iList.length);
+      document.getElementById("totalBadge").textContent = `${shownTotal}개 상품`;
+    }
+
+    function initGA4(ga4Id) {
+      if (!ga4Id) return;
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4Id)}`;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", ga4Id);
+    }
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.q = e.target.value;
+      state.limit = 30;
+      render();
+    });
+    document.getElementById("clearBtn").addEventListener("click", () => {
+      state.q = "";
+      state.limit = 30;
+      render();
+      document.getElementById("searchInput").focus();
+    });
+    document.getElementById("tabs").addEventListener("click", e => {
+      const btn = e.target.closest("[data-tab]");
+      if (!btn) return;
+      state.tab = btn.dataset.tab;
+      state.limit = 30;
+      render();
+    });
+    document.getElementById("moreBtn").addEventListener("click", () => {
+      state.limit += 30;
+      render();
+    });
+    document.addEventListener("click", e => {
+      const kwBtn = e.target.closest("[data-kw]");
+      if (kwBtn) {
+        state.q = kwBtn.dataset.kw;
+        state.limit = 30;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      if (e.target.id === "resetFilterBtn") {
+        state.tab = "all";
+        state.q = "";
+        state.limit = 30;
+        render();
+        return;
+      }
+      const link = e.target.closest("[data-track]");
+      if (link) {
+        const [merchant, id, name, category] = link.dataset.track.split("|");
+        trackClick(merchant, id, name, category);
+      }
+    });
+
+    Promise.all([
+      fetch("products.json", { cache: "no-store" }).then(r => r.json()),
+      fetch("config.json", { cache: "no-store" }).then(r => r.json()).catch(() => ({}))
+    ]).then(([data, cfg]) => {
+      state.data = data;
+      state.cfg = cfg || {};
+      if (state.cfg.ga4_id) initGA4(state.cfg.ga4_id);
+      if (data.updated_at) {
+        document.getElementById("updatedAt").textContent = `최근 업데이트: ${data.updated_at}`;
+      }
+      render();
+    }).catch(() => {
+      document.getElementById("itemsArea").innerHTML = `<div class="empty">상품 목록을 불러오지 못했습니다. 새로고침해 주세요.</div>`;
+    });
+  </script>
+</body>
+</html>

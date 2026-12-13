@@ -1,0 +1,2313 @@
+{
+  "updated_at": "2026-12-13 16:52",
+  "counts": {
+    "all": 176,
+    "mamecome": 3,
+    "beauty": 119,
+    "food": 25,
+    "living": 29
+  },
+  "featured": [
+    {
+      "id": "mamecome-bottle",
+      "name": "마미꼬미 프리미엄 실리콘 젖병 240ml",
+      "badge": "자사 브랜드 · 대표상품",
+      "subtitle": "유륜 밀착 실리콘 젖꼭지 · 6.5cm 와이드 입구 · 국내 제작",
+      "naver_url": "https://smartstore.naver.com/mamecellmall/products/4807867652",
+      "coupang_url": "https://link.coupang.com/a/iGdJj8j8km",
+      "keywords": [
+        "마미꼬미",
+        "젖병",
+        "실리콘젖병",
+        "출산준비물",
+        "링크"
+      ]
+    },
+    {
+      "id": "mamecome-nipple",
+      "name": "마미꼬미 울트라 소프트 실리콘 젖꼭지 (니플)",
+      "badge": "호환 젖꼭지",
+      "subtitle": "부드러운 유륜형 실리콘 니플 단계별 선택",
+      "naver_url": "https://smartstore.naver.com/mamecellmall/products/4807867652",
+      "coupang_url": "https://link.coupang.com/a/iGdJkeAiZw",
+      "keywords": [
+        "마미꼬미",
+        "젖꼭지",
+        "니플",
+        "젖병"
+      ]
+    },
+    {
+      "id": "mamecome-plate",
+      "name": "마미꼬미 실리콘 흡착식판 모음전",
+      "badge": "이유식·유아식",
+      "subtitle": "강력 흡착 실리콘 식판 (미니 식판 수저 포함 / 얌얌 베어 흡착식판)",
+      "naver_url": "https://smartstore.naver.com/mamecellmall/products/4800077454",
+      "coupang_url": null,
+      "keywords": [
+        "마미꼬미",
+        "흡착식판",
+        "유아식판",
+        "식판"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ks48_hair_brush_styler",
+      "name": "티모 링 뿌리볼륨 고데기 남자 여자 프리볼트 휴대용 여행용 헤어 매직기 빗고데기",
+      "brand": "티모",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jq823PjZQG",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "빗매직"
+      ],
+      "latest_when": "2026-12-14T07:45"
+    },
+    {
+      "id": "kl30_bathroom_brush",
+      "name": "온담살림 욕실청소솔 바닥브러쉬 실리콘스퀴지 3종세트",
+      "brand": "온담살림",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jpPyF37elo",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "바닥솔"
+      ],
+      "latest_when": "2026-12-13T11:10"
+    },
+    {
+      "id": "ep34_sebum_softener",
+      "name": "일소 노 트러블럼 필링 스왑 8p",
+      "brand": "일소",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jretMWXTlQ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "왕면봉"
+      ],
+      "latest_when": "2026-12-13T08:20"
+    },
+    {
+      "id": "kf22_popup_strainer",
+      "name": "다이나토리 스텐 원터치 팝업 싱크대 음식물 거름망 소형 8cm",
+      "brand": "다이나토리",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jpSuWqlDum",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "거름망"
+      ],
+      "latest_when": "2026-12-12T19:10"
+    },
+    {
+      "id": "kf21_kimchi_cutter",
+      "name": "인블룸 반포기 김치자르미 김치통 + 커터칼 세트",
+      "brand": "인블룸",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jmQILgpazQ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "깍둑"
+      ],
+      "latest_when": "2026-12-11T10:00"
+    },
+    {
+      "id": "ep33_exfoliating_mitt",
+      "name": "때르미오 일반형 때술술 바디 클렌징 장갑 벙어리형",
+      "brand": "때르미오",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jnBA8FS32a",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "각질"
+      ],
+      "latest_when": "2026-12-11T08:20"
+    },
+    {
+      "id": "ep34_lip_stain",
+      "name": "립타투 틴트팩 골드 필오프 립틴트 떼어내는 타입 입술 착색",
+      "brand": "립타투",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jnsSZ8704y",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "착색"
+      ],
+      "latest_when": "2026-12-11T08:10"
+    },
+    {
+      "id": "ks47_heated_curler",
+      "name": "부이 히팅 뷰러 C타입 충전식 무선 온열 속눈썹 고데기, WHITE, B5EC-04H",
+      "brand": "부이",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jnzdEEU2DY",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "히팅"
+      ],
+      "latest_when": "2026-12-11T07:45"
+    },
+    {
+      "id": "ks44_dove_scrub",
+      "name": "도브 바디 스크럽 금목서향",
+      "brand": "도브",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jlUqEyB3Qq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "스크럽"
+      ],
+      "latest_when": "2026-12-10T17:20"
+    },
+    {
+      "id": "kl27_wire_drying_rack",
+      "name": "스텔스 사각 와이어 빨랫줄 무타공",
+      "brand": "스텔스",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jlTb0oO9HU",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "빨래"
+      ],
+      "latest_when": "2026-12-10T11:10"
+    },
+    {
+      "id": "kl24_mirror_film",
+      "name": "누띤 김서림 방지 사이드미러 좌측 벽면 방수필름 세트, 1세트, 모든차종",
+      "brand": "누띤",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jj5FTmZsK4",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "빗물"
+      ],
+      "latest_when": "2026-12-09T20:20"
+    },
+    {
+      "id": "kf19_upside_sauce_bottle",
+      "name": "데일리픽 묻지않고 흐르지 않는 소분 소스 케첩통, 3개, 300ml",
+      "brand": "데일리픽",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jkMYhw39SC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "케첩"
+      ],
+      "latest_when": "2026-12-09T19:10"
+    },
+    {
+      "id": "ks40_vacuum_jar",
+      "name": "싱글레이드 진공 에센스 공병 15ml, 2개, 투명",
+      "brand": "싱글레이드",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jiCbJTGHCe",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "잔량"
+      ],
+      "latest_when": "2026-12-09T17:20"
+    },
+    {
+      "id": "kl23_cable_clip",
+      "name": "자석 케이블 홀더 세트 USB 케이블 정리 클립 데스크 충전선 정리 벽면 선 정리, 하양, 6개",
+      "brand": "자석",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jiSf2myeM8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "침대선"
+      ],
+      "latest_when": "2026-12-09T11:10"
+    },
+    {
+      "id": "kf17_scallion_shredder",
+      "name": "1+1 파채칼 세트 (청록 팔각 몸통·방사형 칼날)",
+      "brand": "",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jh9E0X6Gdg",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꼬불"
+      ],
+      "latest_when": "2026-12-09T10:00"
+    },
+    {
+      "id": "ep30_heating_brush",
+      "name": "Cygoah 무선 빗 고데기",
+      "brand": "Cygoah",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ji0SXH3r76",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "고데기"
+      ],
+      "latest_when": "2026-12-09T08:20"
+    },
+    {
+      "id": "ep31_dasique_tint",
+      "name": "데이지크 쥬시 듀이 틴트",
+      "brand": "데이지크",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ji0S0tvaG4",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "이슬"
+      ],
+      "latest_when": "2026-12-09T08:10"
+    },
+    {
+      "id": "ks38_eyelid_line",
+      "name": "더분 깃털 누드 단면 쌍꺼풀 테이프 200p A TYPE (7,000원 로켓)",
+      "brand": "더분",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jijh5gdO5Q",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "눈매"
+      ],
+      "latest_when": "2026-12-09T07:45"
+    },
+    {
+      "id": "kl22_dye_sheet",
+      "name": "가성비가브랜드다 이염방지 세탁시트 화이트, 1개, 200개입",
+      "brand": "가성비가브랜드다",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jit9K6dH0C",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물빠짐"
+      ],
+      "latest_when": "2026-12-08T20:20"
+    },
+    {
+      "id": "kf16_splatter_guard",
+      "name": "벨라쿠진 스테인리스 기름튐 방지 덮개",
+      "brand": "벨라쿠진",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jhtbjZKYZU",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "튀김"
+      ],
+      "latest_when": "2026-12-08T19:10"
+    },
+    {
+      "id": "ep29_heel_socks",
+      "name": "굿즈라이프 실리콘 보습 양말 발각질 뒤꿈치 풋케어",
+      "brand": "굿즈라이프",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jiAvK3khqK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "뒤꿈치"
+      ],
+      "latest_when": "2026-12-08T18:20"
+    },
+    {
+      "id": "ep30_donut_serum",
+      "name": "라네즈 도넛 립세럼",
+      "brand": "라네즈",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jiD1V33HCC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "쫀득"
+      ],
+      "latest_when": "2026-12-08T18:10"
+    },
+    {
+      "id": "ks37_french_stamp",
+      "name": "셀프 프렌치 젤네일아트 스탬프 실리콘 스탬핑 도장 꾹꾹이 투명 (5,800원 로켓)",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jibszJLVU4",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "끝선"
+      ],
+      "latest_when": "2026-12-08T17:20"
+    },
+    {
+      "id": "kf15_bowl_cover",
+      "name": "살림홈 뽑아쓰는 그릇커버 100매, 1박스, 투명",
+      "brand": "살림홈",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jgVpFFNrR6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "반찬"
+      ],
+      "latest_when": "2026-12-08T10:00"
+    },
+    {
+      "id": "ep27_gel_gloves",
+      "name": "마레앙코 핸드케어 각질 손건조 실리콘 보습 장갑",
+      "brand": "마레앙코",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jihoDj71zg",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "장갑"
+      ],
+      "latest_when": "2026-12-08T08:20"
+    },
+    {
+      "id": "ep28_flower_balm",
+      "name": "투명 젤리 드라이 플라워 컬러체인지 립스틱 6종 세트",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jinrdJKlAy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꽃물"
+      ],
+      "latest_when": "2026-12-08T08:10"
+    },
+    {
+      "id": "ks28_cuticle",
+      "name": "위드샨 큐티클 소프트너 이레이져 15ml (6,500원 로켓)",
+      "brand": "위드샨",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jbVhoqQpgG",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "말끔"
+      ],
+      "latest_when": "2026-12-08T07:45"
+    },
+    {
+      "id": "kf14_folding_funnel",
+      "name": "체크 주방필수템 접이식 실리콘 깔대기 1+1",
+      "brand": "체크",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jfPb6FDU4X",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "흘림"
+      ],
+      "latest_when": "2026-12-07T19:10"
+    },
+    {
+      "id": "ep25_wash_band",
+      "name": "쿠캐치 손목 물 흐름방지 부드러운 손목 세안밴드",
+      "brand": "쿠캐치",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jgYid6SD4C",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "소매"
+      ],
+      "latest_when": "2026-12-07T18:20"
+    },
+    {
+      "id": "ep26_lip_topcoat",
+      "name": "포렌코즈 mini 레이어링 립 글로스 01 클리어 2g",
+      "brand": "포렌코즈",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jgYibTCXf2",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "탑코트"
+      ],
+      "latest_when": "2026-12-07T18:10"
+    },
+    {
+      "id": "ks36_skin_scrubber",
+      "name": "페이스팩토리 제로필링 피지제거기기 (13,880원 로켓)",
+      "brand": "페이스팩토리",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jgwHVj7sk0",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "콧볼"
+      ],
+      "latest_when": "2026-12-07T17:20"
+    },
+    {
+      "id": "kl20_page_light",
+      "name": "퍼미에잇 휴대용 독서등 LED 북라이트 책갈피 17cm, 블랙투명",
+      "brand": "퍼미에잇",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jgxB8kaWCy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "밤독서"
+      ],
+      "latest_when": "2026-12-07T11:10"
+    },
+    {
+      "id": "kf11_bag_cutter",
+      "name": "데일리오션 꽃게 다용도 3in1 자석 (작은 칼·미니 가위·병따개)",
+      "brand": "데일리오션",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jbd1qzsPcG",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "가위"
+      ],
+      "latest_when": "2026-12-07T10:00"
+    },
+    {
+      "id": "ep22_peeling_gel",
+      "name": "닥터지 브라이트닝 필링 젤",
+      "brand": "닥터지",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jgwIc8fB80",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "반들"
+      ],
+      "latest_when": "2026-12-07T08:20"
+    },
+    {
+      "id": "ep23_mood_glowy",
+      "name": "페리페라 무드 글로이 틴트 4g 26AD",
+      "brand": "페리페라",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jgwIabyQJo",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물빛"
+      ],
+      "latest_when": "2026-12-07T08:10"
+    },
+    {
+      "id": "ks35_body_mitt",
+      "name": "초강력 때수건 때타월 이태리타올 진짜 빅사이즈 때밀이타올 5개 한세트, 그린",
+      "brand": "초강력",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jfcLJ3QvN6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "뽀득"
+      ],
+      "latest_when": "2026-12-07T07:45"
+    },
+    {
+      "id": "ep20_lip_oil",
+      "name": "롬앤 쥬시 플래시 립 오일",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jeZGpfxHMq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "윤기"
+      ],
+      "latest_when": "2026-12-06T18:10"
+    },
+    {
+      "id": "kl19_toilet_tape",
+      "name": "틈제로 초강력 욕실 싱크대 방수테이프",
+      "brand": "틈제로",
+      "category": "living",
+      "url": "https://link.coupang.com/a/je6Z5xmpmS",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "테두리"
+      ],
+      "latest_when": "2026-12-06T11:10"
+    },
+    {
+      "id": "ep18_melting_balm",
+      "name": "롬앤 글래스팅 멜팅 립밤",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jeuAbfZmOi",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "생기"
+      ],
+      "latest_when": "2026-12-06T08:10"
+    },
+    {
+      "id": "ks31_foot_peel",
+      "name": "어퓨 말랑발 30분 필링 삭스",
+      "brand": "어퓨",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jeYpXjxM5I",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "매끈"
+      ],
+      "latest_when": "2026-12-06T07:45"
+    },
+    {
+      "id": "kl18_sheet_grip",
+      "name": "집똑똑이 침대시트 고정 클립 4개 세트",
+      "brand": "집똑똑이",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jbOKk2QQ8a",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "밀림"
+      ],
+      "latest_when": "2026-12-05T20:20"
+    },
+    {
+      "id": "kl17_collar_stain",
+      "name": "SeeHope 다기능 의류 얼룩 제거제 250ml",
+      "brand": "SeeHope",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jaZRM4OGlw",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "누렁"
+      ],
+      "latest_when": "2026-12-05T11:10"
+    },
+    {
+      "id": "ks29_brow_peel",
+      "name": "베리썸 웁스 마이 브로우 타투팩 10g (12,700원 로켓)",
+      "brand": "베리썸",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jc8BQHvoOW",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "빈틈"
+      ],
+      "latest_when": "2026-12-05T07:45"
+    },
+    {
+      "id": "kl16_honeycomb_drawer",
+      "name": "더깔끔 속옷 양말 벌집수납 서랍 칸막이",
+      "brand": "더깔끔",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i9lERhBkWa",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "양말"
+      ],
+      "latest_when": "2026-12-04T20:20"
+    },
+    {
+      "id": "kf10_silicone_pourer",
+      "name": "리온하임 실리콘 푸어러 오일 양념 소스 원터치 마개",
+      "brand": "리온하임",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jahLzuPdn3",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꽂기"
+      ],
+      "latest_when": "2026-12-04T19:10"
+    },
+    {
+      "id": "kl15_spin_scrubber",
+      "name": "SOVI 전동 청소솔 무선 욕실 화장실 청소기 각도 길이조절 7종 브러시 분당 400회전",
+      "brand": "SOVI",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i8VjBh52rc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물때"
+      ],
+      "latest_when": "2026-12-04T11:10"
+    },
+    {
+      "id": "kf09_chainmail_scrubber",
+      "name": "오터스마켓 316L 스텐링 수세미 18*18 빅사이즈 반영구 그물망 수세미",
+      "brand": "오터스마켓",
+      "category": "food",
+      "url": "https://link.coupang.com/a/i3h5cy33GC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "갑옷"
+      ],
+      "latest_when": "2026-12-04T10:00"
+    },
+    {
+      "id": "ep17_winter_pad",
+      "name": "메디힐 마데카소사이드 흔적 패드 100매입",
+      "brand": "메디힐",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ja0MdVaTIa",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "진정"
+      ],
+      "latest_when": "2026-12-04T08:20"
+    },
+    {
+      "id": "ks22_hair_dry_cap",
+      "name": "홈모어 퀵드라이 헤어랩 MAX 극세사 긴머리 수건, 플로럴 핑크, 2개",
+      "brand": "홈모어",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ja9FFB7ow8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물기"
+      ],
+      "latest_when": "2026-12-04T07:45"
+    },
+    {
+      "id": "kl14_pet_roller",
+      "name": "딩동펫 반영구돌돌이 털 제거용품 19 x 19 cm",
+      "brand": "딩동펫",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i7VUVd3raK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "소파"
+      ],
+      "latest_when": "2026-12-03T20:20"
+    },
+    {
+      "id": "ep16_winter_gloss",
+      "name": "티르티르 글로우 팝 틴티드 립 오일 02 HONEY POMELO",
+      "brand": "티르티르",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i11Gt8hXVY",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "촉촉"
+      ],
+      "latest_when": "2026-12-03T18:10"
+    },
+    {
+      "id": "kl13_sliding_drawer",
+      "name": "키친앤홈 국산 슬라이딩 리빙박스",
+      "brand": "키친앤홈",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i7FfbCynng",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "서랍"
+      ],
+      "latest_when": "2026-12-03T11:10"
+    },
+    {
+      "id": "ks20_gel_nail_sticker",
+      "name": "에이프릴네일 나나글로우 반경화 젤 네일 스티커 20p 세트 (6,060원 로켓)",
+      "brand": "에이프릴네일",
+      "category": "beauty",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5307448&pageKey=7290575308&itemId=19235080742&vendorItemId=86351512067",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "손끝"
+      ],
+      "latest_when": "2026-12-03T07:45"
+    },
+    {
+      "id": "kl12_thermal_curtain",
+      "name": "타리홈스 현관문 바람막이 방풍 방한 커튼 자석",
+      "brand": "타리홈스",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i7fLqHgqrc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "외풍"
+      ],
+      "latest_when": "2026-12-02T20:20"
+    },
+    {
+      "id": "kl11_camera_grip",
+      "name": "텔레신 맥세이프 스마트폰 스냅샷 핸들 P5-MP-001BK",
+      "brand": "텔레신",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i5ALdNOtcO",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "촬영"
+      ],
+      "latest_when": "2026-12-02T11:10"
+    },
+    {
+      "id": "ks19_water_treatment",
+      "name": "엘라스틴 카멜리아 블랙 헤어 워터 트리트먼트 로즈부케향",
+      "brand": "엘라스틴",
+      "category": "beauty",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5307448&pageKey=7347302430&itemId=188",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "찰랑"
+      ],
+      "latest_when": "2026-12-02T07:45"
+    },
+    {
+      "id": "kl10_toilet_brush",
+      "name": "조이보스 일회용 변기 클리너 브러쉬 본품+리필",
+      "brand": "조이보스",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i5aSezXsnk",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "욕실"
+      ],
+      "latest_when": "2026-12-01T20:20"
+    },
+    {
+      "id": "kl09_vacuum_bag",
+      "name": "무선 압축팩 공기흡입기 이불 압축펌프 휴대용 에어펌프",
+      "brand": "",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i4k5hH8Slw",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "부피"
+      ],
+      "latest_when": "2026-12-01T11:10"
+    },
+    {
+      "id": "kl08_pants_hanger",
+      "name": "기본 접이식 바지걸이 5단 화이트스탠후크",
+      "brand": "",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i3vkdTcIzk",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "옷장"
+      ],
+      "latest_when": "2026-11-30T20:20"
+    },
+    {
+      "id": "kl07_mini_charger",
+      "name": "뉴클 PD 고속 22.5W 도킹형 보조배터리 메인 8핀 + 서브 C타입 스트랩 5000mAh",
+      "brand": "뉴클",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i2FzTKCbca",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "완충"
+      ],
+      "latest_when": "2026-11-30T11:10"
+    },
+    {
+      "id": "ep16_idol_lash",
+      "name": "투쿨포스쿨 아트클래스 매지컬 픽싱 마스카라 2호 다크 브라운",
+      "brand": "투쿨포스쿨",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i2patux0w0",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "궁금"
+      ],
+      "latest_when": "2026-11-30T08:20"
+    },
+    {
+      "id": "kl06_sensor_light",
+      "name": "캥거 충전형 LED 조명 베란다 현관 센서등 30cm",
+      "brand": "캥거",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i2hcpV5G6S",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "불빛"
+      ],
+      "latest_when": "2026-11-29T20:20"
+    },
+    {
+      "id": "kf07_chicken_shredder",
+      "name": "GUNU 닭가슴살 간편 찢기 슬라이서 블랙",
+      "brand": "GUNU",
+      "category": "food",
+      "url": "https://link.coupang.com/a/i1YYSLAEmG",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "분쇄"
+      ],
+      "latest_when": "2026-11-29T19:10"
+    },
+    {
+      "id": "ep15_led_booster",
+      "name": "스킨뉴 갈바닉 마사지기 고주파 얼굴 뷰티디바이스 진동클렌저 피부관리기",
+      "brand": "스킨뉴",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i11Gp9RoxE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "관리"
+      ],
+      "latest_when": "2026-11-29T18:20"
+    },
+    {
+      "id": "kl04_winter_item",
+      "name": "HOONYS 눈오리집게세트 4종세트 스노우볼메이커 눈오리, 큰눈오리집게+소형오리+눈사람+대형하트, 1개",
+      "brand": "HOONYS",
+      "category": "living",
+      "url": "https://link.coupang.com/a/iZ6tiLnpq8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "눈오리"
+      ],
+      "latest_when": "2026-11-29T11:10"
+    },
+    {
+      "id": "kf05_xmas_party",
+      "name": "[로켓프레시] 모위 노르웨이산 프리미엄 생연어 횟감용 (냉장)",
+      "brand": "[로켓프레시]",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iZ5O8srMKy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "생연어"
+      ],
+      "latest_when": "2026-11-29T10:00"
+    },
+    {
+      "id": "ep13_peeloff_pack",
+      "name": "아브카 바르는 콜라겐 필오프 모공 랩핑 마스크 100ml",
+      "brand": "아브카",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iZ40ONjAwC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물광팩"
+      ],
+      "latest_when": "2026-11-29T08:20"
+    },
+    {
+      "id": "kf04_diet_snack",
+      "name": "더존건강 한끼곤약젤리 4종 세트 28개입",
+      "brand": "더존건강",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iZ6HZLLR7c",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "곤약"
+      ],
+      "latest_when": "2026-11-28T19:10"
+    },
+    {
+      "id": "ep14_flat_brush",
+      "name": "록스 일자형 파운데이션 납작 브러쉬",
+      "brand": "록스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i1qzXxhusd",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "링크"
+      ],
+      "latest_when": "2026-11-28T18:20"
+    },
+    {
+      "id": "ep15_glowy_tint",
+      "name": "데이지크 쥬시 듀이 틴트 07 체리소다",
+      "brand": "데이지크",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i1qz2Zgfoi",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "탱글"
+      ],
+      "latest_when": "2026-11-28T18:10"
+    },
+    {
+      "id": "ks11_brush_cleaner",
+      "name": "트랠리 메이크업 브러쉬 세척 건조 올인원 (그레이/핑크)",
+      "brand": "트랠리",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/i1x1Guv2lM",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "세척"
+      ],
+      "latest_when": "2026-11-28T17:20"
+    },
+    {
+      "id": "kl05_draft_stopper",
+      "name": "모나코올리브 외풍차단 틈새차단 실리콘 문풍지 테이프 35mm x 5m",
+      "brand": "모나코올리브",
+      "category": "living",
+      "url": "https://link.coupang.com/a/i1Qx4kcksS",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "문풍지"
+      ],
+      "latest_when": "2026-11-28T11:10"
+    },
+    {
+      "id": "kf06_pot_scrubber",
+      "name": "크리담 탄냄비 매직수세미 기름때 찌든때 제거 5p, 1세트, 5개",
+      "brand": "크리담",
+      "category": "food",
+      "url": "https://link.coupang.com/a/i0TVOIQUQm",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "어디"
+      ],
+      "latest_when": "2026-11-28T10:00"
+    },
+    {
+      "id": "ep12_marshmallow_puff",
+      "name": "데이바이데이 마시멜로우 대왕 쿠션 퍼프",
+      "brand": "데이바이데이",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iY5GumGhYi",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "정보"
+      ],
+      "latest_when": "2026-11-28T08:20"
+    },
+    {
+      "id": "ep14_velvet_tint",
+      "name": "3CE 벨벳 립 틴트 플러쉬 토프",
+      "brand": "3CE",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iY5GwruRm9",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "보송"
+      ],
+      "latest_when": "2026-11-28T08:10"
+    },
+    {
+      "id": "ks09_hair_ampoule",
+      "name": "헤어플러스 단백질 본드 앰플 헤어에센스",
+      "brand": "헤어플러스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iZ56JEuazs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "뭐야"
+      ],
+      "latest_when": "2026-11-28T07:45"
+    },
+    {
+      "id": "kl03_shoe_glue",
+      "name": "Gaayou 강력 신발 접착제 운동화 구두 가죽 신발 밑창 접착 강력 순간잡착제 다용도 방수 본드",
+      "brand": "Gaayou",
+      "category": "living",
+      "url": "https://link.coupang.com/a/iZr4JfMtNc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "나도"
+      ],
+      "latest_when": "2026-11-27T20:20"
+    },
+    {
+      "id": "kf04_salmon_ring",
+      "name": "인글로우 스텐 베이킹 디저트 무스링 케이크 원형 몰드 + 푸셔 세트, 1세트",
+      "brand": "인글로우",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iZ5Q06uXBY",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "파티"
+      ],
+      "latest_when": "2026-11-27T19:10"
+    },
+    {
+      "id": "ep11_lash_serum",
+      "name": "코스노리 롱 액티브 아이래쉬 세럼",
+      "brand": "코스노리",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUqazdqNGu",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "영양제"
+      ],
+      "latest_when": "2026-11-27T18:20"
+    },
+    {
+      "id": "ep13_soctattoo_tint",
+      "name": "포렌코즈 속타투 립틴트",
+      "brand": "포렌코즈",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUiagFsPF6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "체리"
+      ],
+      "latest_when": "2026-11-27T18:10"
+    },
+    {
+      "id": "ks08_metal_mascara",
+      "name": "투쿨포스쿨 디테일링 메탈 마스카라 1호 애쉬 블랙",
+      "brand": "투쿨포스쿨",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iYqqLSXcbI",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "가닥"
+      ],
+      "latest_when": "2026-11-27T17:20"
+    },
+    {
+      "id": "kf03_dish_roll_rack",
+      "name": "코멧 키친 실리콘 식기건조 롤매트",
+      "brand": "코멧",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iZei9SzFi8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "건조"
+      ],
+      "latest_when": "2026-11-27T10:00"
+    },
+    {
+      "id": "ep10_pore_brush",
+      "name": "루브앤 피지쏙 저자극 모공 세안 브러쉬 2개",
+      "brand": "루브앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUjFZgTod3",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "세안"
+      ],
+      "latest_when": "2026-11-27T08:20"
+    },
+    {
+      "id": "ep12_double_glaze",
+      "name": "머지 더블 글레이즈 락커 립글로스",
+      "brand": "머지",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUiagwHCCW",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꿀광"
+      ],
+      "latest_when": "2026-11-27T08:10"
+    },
+    {
+      "id": "ks01_root_volume_clip",
+      "name": "루메르 앞머리 뿌리 볼륨 집게",
+      "brand": "루메르",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iVfeC3mXDM",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "뿌리"
+      ],
+      "latest_when": "2026-11-27T07:45"
+    },
+    {
+      "id": "kl02_lint_remover",
+      "name": "강력 보풀 제거기 1위 세탁소용 휴대용 충전식 6중날",
+      "brand": "충전식",
+      "category": "living",
+      "url": "https://link.coupang.com/a/iXwOBZyvNQ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "니트"
+      ],
+      "latest_when": "2026-11-26T20:20"
+    },
+    {
+      "id": "ep09_brow_cara",
+      "name": "머지 더 퍼스트 프루프 브로우 마스카라",
+      "brand": "머지",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUjFZbxmJE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "브로우"
+      ],
+      "latest_when": "2026-11-26T18:20"
+    },
+    {
+      "id": "ep11_glow_veil",
+      "name": "바닐라코 글로우 베일 틴트",
+      "brand": "바닐라코",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUiagpAM56",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "베일"
+      ],
+      "latest_when": "2026-11-26T18:10"
+    },
+    {
+      "id": "ks07_eyeliner_stamp",
+      "name": "딥톡 플랫모 아이라이너 브러쉬 DT0489",
+      "brand": "딥톡",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iYcpIFcHHE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꼬리"
+      ],
+      "latest_when": "2026-11-26T17:20"
+    },
+    {
+      "id": "kl01_mold_gel",
+      "name": "SeeHope 곰팡이 세정 젤 250ml",
+      "brand": "SeeHope",
+      "category": "living",
+      "url": "https://link.coupang.com/a/iWRmzsQdB6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "곰팡"
+      ],
+      "latest_when": "2026-11-26T11:10"
+    },
+    {
+      "id": "ep08_aegyosal_pen",
+      "name": "메리몽드 슈퍼트임 펜 아이라이너",
+      "brand": "메리몽드",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUjFY5QwQ8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "애교살"
+      ],
+      "latest_when": "2026-11-26T08:20"
+    },
+    {
+      "id": "ep10_couture_glaze",
+      "name": "에스쁘아 꾸뛰르 립틴트 글레이즈",
+      "brand": "에스쁘아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUiagjaTkq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "시럽"
+      ],
+      "latest_when": "2026-11-26T08:10"
+    },
+    {
+      "id": "ks03_hairline_powder",
+      "name": "에뛰드 팡팡 헤어 섀도우 3.5g",
+      "brand": "에뛰드",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iVifFaqEN2",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "이마"
+      ],
+      "latest_when": "2026-11-26T07:45"
+    },
+    {
+      "id": "kf02_garlic_chopper",
+      "name": "무선 미니 전동 마늘다지기 USB충전 250ml 양념 야채 분쇄기",
+      "brand": "무선",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iWRlrVTAPc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "마늘"
+      ],
+      "latest_when": "2026-11-25T19:10"
+    },
+    {
+      "id": "ep07_silicone_brush",
+      "name": "스튜디오17 실리콘 립 브러쉬",
+      "brand": "스튜디오17",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUhfpiTcyW",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "브러쉬"
+      ],
+      "latest_when": "2026-11-25T18:20"
+    },
+    {
+      "id": "ep09_blur_glowy",
+      "name": "딘토 블러 글로이 립 틴트",
+      "brand": "딘토",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUhfpzbdcq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "로즈"
+      ],
+      "latest_when": "2026-11-25T18:10"
+    },
+    {
+      "id": "ks06_foot_file",
+      "name": "투데이리빙 4세대 글라스 각질 제거기",
+      "brand": "투데이리빙",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iWSTCFmT1M",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "발"
+      ],
+      "latest_when": "2026-11-25T17:20"
+    },
+    {
+      "id": "kf01_oil_sprayer",
+      "name": "하루꿈 원터치 오일 리필 2WAY 오일 스프레이 유리 오일병 600ml",
+      "brand": "하루꿈",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iWJvjI9Zsa",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "기름"
+      ],
+      "latest_when": "2026-11-25T10:00"
+    },
+    {
+      "id": "ep06_brow_trimmer",
+      "name": "아넬르 저자극 전동 눈썹정리기",
+      "brand": "아넬르",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUiaf9FK6S",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "눈썹"
+      ],
+      "latest_when": "2026-11-25T08:20"
+    },
+    {
+      "id": "ep08_fruity_glam",
+      "name": "라카 프루티 글램 틴트 미니",
+      "brand": "라카",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iUhfpqhDdQ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "유리"
+      ],
+      "latest_when": "2026-11-25T08:10"
+    },
+    {
+      "id": "ks05_collagen_wrap",
+      "name": "바이오던스 하이드로 세라놀 리얼 딥 마스크 4매",
+      "brand": "바이오던스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iWQD5E0NTE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "투명"
+      ],
+      "latest_when": "2026-11-25T07:45"
+    },
+    {
+      "id": "ep07_glaze_tint",
+      "name": "지베르니 듀이 립 글레이즈 틴트",
+      "brand": "지베르니",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iTzKVF54r6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "글레이즈"
+      ],
+      "latest_when": "2026-11-24T18:10"
+    },
+    {
+      "id": "ep03_lip_plumper",
+      "name": "바닐라코 볼륨 립 플럼퍼 맥시",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iQZwpktnpc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "플럼퍼"
+      ],
+      "latest_when": "2026-11-24T18:10"
+    },
+    {
+      "id": "ks02_flyaway_fixer",
+      "name": "모에타 잔머리 픽서 12ml",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iVhyVf80eO",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "정리"
+      ],
+      "latest_when": "2026-11-24T17:10"
+    },
+    {
+      "id": "ep06_juicy_tint",
+      "name": "롬앤 더 쥬시 래스팅 틴트",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iTzoOcAJzw",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "과즙"
+      ],
+      "latest_when": "2026-11-24T08:10"
+    },
+    {
+      "id": "ep02_makeup_spatula",
+      "name": "드노윌 스테인리스 메이크업 파운데이션 스파츌라 세트",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iQXB65qd9E",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "스파츌라"
+      ],
+      "latest_when": "2026-11-24T08:10"
+    },
+    {
+      "id": "aura-ep44_",
+      "name": "린제이 리네추럴 블랙머드 모델링팩 지퍼백 400g 팩도구 세트",
+      "brand": "린제이",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRhbnaVZZY",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "고무팩"
+      ],
+      "latest_when": "2026-11-24T07:40"
+    },
+    {
+      "id": "aura-ep43_",
+      "name": "피캄 홀리바질 버블 딥 마스크 90g",
+      "brand": "피캄",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRgs16HesC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "버블팩"
+      ],
+      "latest_when": "2026-11-23T19:40"
+    },
+    {
+      "id": "ep02_peach_lip",
+      "name": "글래스팅 멜팅 피치코랄 립밤",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRrjUKk6i4",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "피치밤"
+      ],
+      "latest_when": "2026-11-23T18:10"
+    },
+    {
+      "id": "ep01_noglue_lash",
+      "name": "노글루 접착제 없는 속눈썹 핀셋 세트",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iQqMtsGJ2G",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "노글루"
+      ],
+      "latest_when": "2026-11-23T18:10"
+    },
+    {
+      "id": "aura-ep19_",
+      "name": "파넬 시카마누 세럼 쿠션",
+      "brand": "파넬",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iI56fN2FZk",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "시카마누",
+        "파넬색"
+      ],
+      "latest_when": "2026-11-23T17:10"
+    },
+    {
+      "id": "ep05_water_tint",
+      "name": "롬앤 글래스팅 워터 틴트",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iToQAhsOrI",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "물막"
+      ],
+      "latest_when": "2026-11-23T08:10"
+    },
+    {
+      "id": "ep05_blackhead",
+      "name": "아쿠아 초음파 워터필링기",
+      "brand": "아쿠아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iTyplrQktE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "필링기"
+      ],
+      "latest_when": "2026-11-23T08:10"
+    },
+    {
+      "id": "aura-ep39_",
+      "name": "닥터자르트 시카페어 수딩 컬러 코렉팅 트리트먼트",
+      "brand": "닥터자르트",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRe03LvVRs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "초록크림"
+      ],
+      "latest_when": "2026-11-23T07:40"
+    },
+    {
+      "id": "aura-ep28_-_b",
+      "name": "삼양 불닭볶음면 큰컵 105g",
+      "brand": "삼양식품",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iMVeTNU3vU",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "불닭",
+        "얼음산",
+        "백배컵"
+      ],
+      "latest_when": "2026-11-22T19:40"
+    },
+    {
+      "id": "ep04_3d_gloss",
+      "name": "3D 유리알 볼류밍 립글로스 70%",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRIkL0Geya",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "글로스"
+      ],
+      "latest_when": "2026-11-22T18:10"
+    },
+    {
+      "id": "ep04_heated_curler",
+      "name": "꿀쥬 히팅 뷰러 속눈썹 고데기",
+      "brand": "",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRNctj8fJI",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "뷰러"
+      ],
+      "latest_when": "2026-11-22T18:10"
+    },
+    {
+      "id": "aura-ep36_",
+      "name": "메디큐브 제로 모공 블랙헤드 머드팩 100g",
+      "brand": "메디큐브",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRcadnMAQS",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "메디큐브"
+      ],
+      "latest_when": "2026-11-22T07:40"
+    },
+    {
+      "id": "aura-ep34_",
+      "name": "티핏 커버 업 프로 컨실러",
+      "brand": "티핏",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iQ93Sr18dU",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "티핏"
+      ],
+      "latest_when": "2026-11-21T19:40"
+    },
+    {
+      "id": "aura-ep33_",
+      "name": "코스알엑스 어드벤스드 스네일 래디언스 듀얼 에센스",
+      "brand": "코스알엑스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iOCxKG0N88",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "달팽이"
+      ],
+      "latest_when": "2026-11-20T19:40"
+    },
+    {
+      "id": "aura-ep32_-_a",
+      "name": "닥터엘시아 퓨어 그라인딩 클렌징 밤",
+      "brand": "닥터엘시아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iOCxKAG76O",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "그라인딩",
+        "알테아"
+      ],
+      "latest_when": "2026-11-20T17:10"
+    },
+    {
+      "id": "aura-ep31_",
+      "name": "라네즈 립 슬리핑 마스크 EX 베리",
+      "brand": "라네즈",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iOCxKvaVOe",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "슬리핑"
+      ],
+      "latest_when": "2026-11-20T07:40"
+    },
+    {
+      "id": "aura-ep27_",
+      "name": "메디큐브 딥 비타C 캡슐 크림",
+      "brand": "메디큐브",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iKI1COYH00",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "캡슐"
+      ],
+      "latest_when": "2026-11-19T19:40"
+    },
+    {
+      "id": "aura-ep30_",
+      "name": "빙그레 바나나맛우유 240ml",
+      "brand": "빙그레",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iMVeT7O4Ci",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "바나나우유"
+      ],
+      "latest_when": "2026-11-19T17:40"
+    },
+    {
+      "id": "aura-ep26_",
+      "name": "닥터멜락신 멜라씨이 페룰릭 다크서클 눈가 아이크림 15g",
+      "brand": "닥터멜락신",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iKI1CHMCqq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "아이크림"
+      ],
+      "latest_when": "2026-11-19T17:10"
+    },
+    {
+      "id": "aura-ep29_-_b",
+      "name": "오리온 꼬북칩 초코츄러스맛",
+      "brand": "오리온",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iMVeT3uHWT",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "츄러스"
+      ],
+      "latest_when": "2026-11-19T12:10"
+    },
+    {
+      "id": "aura-ep29_-_a",
+      "name": "오리온 꼬북칩 콘스프맛 + 초코츄러스맛 세트",
+      "brand": "오리온",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iMVeTUifZs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "꼬북칩"
+      ],
+      "latest_when": "2026-11-19T12:10"
+    },
+    {
+      "id": "aura-ep28_-_a",
+      "name": "삼양 까르보 불닭볶음면 130g",
+      "brand": "삼양식품",
+      "category": "food",
+      "url": "https://link.coupang.com/a/iMVeTG8Moe",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "까르보"
+      ],
+      "latest_when": "2026-11-19T08:10"
+    },
+    {
+      "id": "aura-ep25_-_a",
+      "name": "아누아 PDRN 콜라겐 멜팅 넥 패치 4매",
+      "brand": "아누아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iKI1CBqDBs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "멜팅",
+        "목주름"
+      ],
+      "latest_when": "2026-11-19T07:40"
+    },
+    {
+      "id": "aura-ep23_",
+      "name": "프란츠 선쉴드 펩타이드 선패치 18회분",
+      "brand": "프란츠",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iJJ29bzOOi",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "패치"
+      ],
+      "latest_when": "2026-11-18T19:40"
+    },
+    {
+      "id": "aura-ep22_",
+      "name": "아렌시아 떡솝 프레시 그린 라이스모찌 클렌저",
+      "brand": "아렌시아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iJJ286f7aC",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "모찌"
+      ],
+      "latest_when": "2026-11-18T17:10"
+    },
+    {
+      "id": "aura-ep24_-_b",
+      "name": "네오젠 더마로지 볼륨 메탈 마스카라 4ml",
+      "brand": "네오젠",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iJIBqlSvkW",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "볼륨"
+      ],
+      "latest_when": "2026-11-18T07:40"
+    },
+    {
+      "id": "aura-ep24_-_a",
+      "name": "네오젠 더마로지 슬림 메탈 마스카라",
+      "brand": "네오젠",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iJH0HrE1lc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "마스카라"
+      ],
+      "latest_when": "2026-11-18T07:40"
+    },
+    {
+      "id": "_-_",
+      "name": "퓌 립앤치크 블러리 푸딩팟 5g",
+      "brand": "퓌",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iIH279PJMy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "푸딩팟",
+        "블러셔"
+      ],
+      "latest_when": "2026-11-17T19:40"
+    },
+    {
+      "id": "_-_-135",
+      "name": "메디큐브 콜라겐 나이트 랩핑마스크",
+      "brand": "메디큐브",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iIH28fye1k",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "랩핑",
+        "콜라겐"
+      ],
+      "latest_when": "2026-11-17T17:10"
+    },
+    {
+      "id": "aura-ep18_",
+      "name": "에뛰드 디어달링 워터 틴트",
+      "brand": "에뛰드",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iHS6dWXx12",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "에뛰드"
+      ],
+      "latest_when": "2026-11-16T19:40"
+    },
+    {
+      "id": "_-_-137",
+      "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
+      "brand": "언리시아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iH4RoyLksK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "언리시아"
+      ],
+      "latest_when": "2026-11-16T17:40"
+    },
+    {
+      "id": "aura-ep17_",
+      "name": "하우스오브허 미드나잇 수딩 클렌징밤",
+      "brand": "하우스오브허",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iHS6dQDuyi",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "수딩밤"
+      ],
+      "latest_when": "2026-11-16T17:10"
+    },
+    {
+      "id": "ep16-b",
+      "name": "토니모리 더블커버 듀얼 컨실러",
+      "brand": "토니모리",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iHS6dLWIoK",
+      "coupang": true,
+      "similar": true,
+      "keywords": [
+        "컨실러"
+      ],
+      "latest_when": "2026-11-16T07:40"
+    },
+    {
+      "id": "aura-ep16_",
+      "name": "티르티르 마스크 핏 AI 필터 쿠션",
+      "brand": "티르티르",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iHQeBjIPvM",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "필터"
+      ],
+      "latest_when": "2026-11-16T07:40"
+    },
+    {
+      "id": "aura-ep15_",
+      "name": "파넬 글래시얼 바이옴 워터 노세범 쿠션",
+      "brand": "파넬",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iEHOqMZhFA",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "노세범"
+      ],
+      "latest_when": "2026-11-15T19:40"
+    },
+    {
+      "id": "aura-ep14_",
+      "name": "롬앤 글래스팅 멜팅 립밤",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iEHOqIkikK",
+      "coupang": true,
+      "similar": true,
+      "keywords": [
+        "롬앤"
+      ],
+      "latest_when": "2026-11-15T17:10"
+    },
+    {
+      "id": "aura-ep09_",
+      "name": "오브제 오일 컨트롤 피니셔 파우더 팩트",
+      "brand": "오브제",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCEPHnMq96",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "파우더"
+      ],
+      "latest_when": "2026-11-15T12:30"
+    },
+    {
+      "id": "aura-ep13_",
+      "name": "메디힐 블랙헤드 멜팅 클리어 코팩",
+      "brand": "메디힐",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iEHOqyG5iS",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "코팩"
+      ],
+      "latest_when": "2026-11-15T07:40"
+    },
+    {
+      "id": "aura-ep12_",
+      "name": "밀크터치 블랙 필오프 립 타투",
+      "brand": "밀크터치",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCPYlTDbga",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "타투"
+      ],
+      "latest_when": "2026-11-14T19:40"
+    },
+    {
+      "id": "aura-ep12_-146",
+      "name": "페리페라 잉크 필오프 립 스테인",
+      "brand": "페리페라",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCPYlNQmzc",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "필오프"
+      ],
+      "latest_when": "2026-11-14T19:40"
+    },
+    {
+      "id": "aura-ep11_",
+      "name": "아누아 어성초 포어 컨트롤 클렌징 오일",
+      "brand": "아누아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCPYlJsrkq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "클렌징"
+      ],
+      "latest_when": "2026-11-14T17:10"
+    },
+    {
+      "id": "aura-ep10_-_b",
+      "name": "브이티 리들샷 1300 에센스",
+      "brand": "브이티코스메틱",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCPYlEBsey",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "주사기"
+      ],
+      "latest_when": "2026-11-14T07:40"
+    },
+    {
+      "id": "aura-ep10_-_a",
+      "name": "브이티 리들샷 700",
+      "brand": "브이티코스메틱",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCPYlyv1xI",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "리들샷"
+      ],
+      "latest_when": "2026-11-14T07:40"
+    },
+    {
+      "id": "aura-ep09_-150",
+      "name": "헤라 에어리 파우더 프라이머",
+      "brand": "헤라",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCEPHhL2Ga",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "프라이머"
+      ],
+      "latest_when": "2026-11-13T19:40"
+    },
+    {
+      "id": "aura-ep08_",
+      "name": "이니스프리 데일리 UV 디펜스 선스크린",
+      "brand": "이니스프리",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCmpw99RRc",
+      "coupang": true,
+      "similar": true,
+      "keywords": [
+        "선크림"
+      ],
+      "latest_when": "2026-11-13T17:10"
+    },
+    {
+      "id": "aura-ep07_",
+      "name": "엘로엘 블랑 커버 크림 스틱 파운데이션",
+      "brand": "엘로엘",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iCmpw4Dx6a",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "스틱"
+      ],
+      "latest_when": "2026-11-13T07:40"
+    },
+    {
+      "id": "aura-ep06_",
+      "name": "VT 리들샷 립 플럼퍼",
+      "brand": "VT 리들샷",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iAwTICjVpQ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "립"
+      ],
+      "latest_when": "2026-11-12T19:40"
+    },
+    {
+      "id": "aura-ep04_",
+      "name": "엔트로피 오간자 핏 스파츌라 파운데이션",
+      "brand": "엔트로피",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iAwTIwM3yK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "파데"
+      ],
+      "latest_when": "2026-11-12T17:10"
+    },
+    {
+      "id": "aura-ep01_",
+      "name": "닥터멜락신 필샷 화이트 라이스 앰플",
+      "brand": "멜락신",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iAwTIqrq69",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "앰플"
+      ],
+      "latest_when": "2026-11-12T07:40"
+    },
+    {
+      "id": "aura-ep05_",
+      "name": "바이오던스 바이오 콜라겐 리얼 딥 마스크",
+      "brand": "바이오던스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/izC0VezrHN",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "마스크"
+      ],
+      "latest_when": "2026-11-11T19:40"
+    },
+    {
+      "id": "aura-ep03_",
+      "name": "에이프릴스킨 히어로 올데이 플럼핑 틴트",
+      "brand": "에이프릴스킨",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/izC0U66xZ6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "틴트"
+      ],
+      "latest_when": "2026-11-11T17:10"
+    },
+    {
+      "id": "aura-ep02_",
+      "name": "티르티르 마스크핏 레드 쿠션",
+      "brand": "티르티르",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/izC0U18f2O",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "쿠션"
+      ],
+      "latest_when": "2026-11-11T07:40"
+    },
+    {
+      "id": "ks45_hair_serum",
+      "name": "라입 어드밴스드 2X 아르간오일 헤어에센스 100ml",
+      "brand": "라입",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jl2ZVX2Efs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "손상모"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kl28_telephoto_lens",
+      "name": "Veralool 휴대폰 콘서트 망원경 미니 스마트폰 핸드폰렌즈 망원렌즈",
+      "brand": "Veralool",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jmgavMO2pg",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "망원"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ep33_glasting_gloss",
+      "name": "롬앤 글래스팅 컬러 글로스",
+      "brand": "롬앤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jloqwMtYUm",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "도화"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ep32_collagen_gelmask",
+      "name": "바이오던스 바이오 콜라겐 리얼 딥 마스크 34g",
+      "brand": "바이오던스",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jloqo5cpem",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "속광"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kl26_rug_gripper",
+      "name": "이리로 매직 실리콘 겔패드, 1세트",
+      "brand": "이리로",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jlpbULgrcG",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "러그"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kf20_foldable_bag_rack",
+      "name": "한앤영 스테인리스 접이식 비닐봉투 거치대 음식물쓰레기 봉투걸이 텀블러 건조대",
+      "brand": "한앤영",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jlvXdt07aK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "껍질"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kf18_microwave_steamer",
+      "name": "심플아이콘 모노 스마트 찜기 대 + 중 세트",
+      "brand": "심플아이콘",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jiBKYOydyK",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "폭신"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ks43_auto_brush_washer",
+      "name": "[세척끝판왕!] 애니윙 메이크업 브러쉬 전동 세척기 클리너 (15,000원 로켓)",
+      "brand": "[세척끝판왕!]",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jkTLGBKIzA",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "회전"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ep32_jelfit_tint",
+      "name": "AMUSE 젤핏 틴트",
+      "brand": "AMUSE",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jkOOm1kkr6",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "젤리광"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ep31_fork_brow",
+      "name": "아이브로우 펜 4팁 포크 워터프루프 내추럴 눈썹 결 표현 롱래스팅",
+      "brand": "아이브로우",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jkOOhgmocS",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "한올"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kl25_quilt_clip",
+      "name": "케이치 이불 고정 집게 클립 침대 시트 커버 6개, 화이트+핑크",
+      "brand": "케이치",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jkVh4uyRBk",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "이불"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ks42_cat_eye_nail",
+      "name": "캣아이 자석젤 홀로그램 글리터 젤네일 별빛 은하수 네일아트 사은품 증정",
+      "brand": "캣아이",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jkRHXfTOdE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "영롱"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "kl24_food_cover",
+      "name": "리비뉴 뽑아쓰는 일회용 비닐 그릇커버 500p, 1개",
+      "brand": "리비뉴",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jkab2ApqHA",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "밀봉"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ep17_lip_patch",
+      "name": "프레티 리얼비타 하이드로겔 립 패치 30개입",
+      "brand": "프레티",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jbfRxmIjlI",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "도톰"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "aura-ep45_",
+      "name": "이지덤 퀵카밍 마이크로샷 스팟패치",
+      "brand": "이지덤",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/iRhSZODOBE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "이지덤"
+      ],
+      "latest_when": ""
+    }
+  ]
+}
