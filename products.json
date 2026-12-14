@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13 20:24",
+  "updated_at": "2026-12-15 08:19",
   "counts": {
-    "all": 177,
+    "all": 178,
     "mamecome": 3,
     "beauty": 120,
     "food": 25,
-    "living": 29
+    "living": 30
   },
   "featured": [
     {
@@ -2126,6 +2126,19 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
+    },
+    {
+      "id": "kl31_car_cupholder",
+      "name": "접이식 차량용 컵홀더 자동차 도어 물컵 거치대 실리콘 커버 논슬립, 레드, 1개",
+      "brand": "접이식",
+      "category": "living",
+      "url": "https://link.coupang.com/a/juca8ypaI8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "컵홀더"
+      ],
+      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
