@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:19",
+  "updated_at": "2026-12-15 08:24",
   "counts": {
     "all": 178,
     "mamecome": 3,
@@ -53,6 +53,19 @@
     }
   ],
   "items": [
+    {
+      "id": "kl31_car_cupholder",
+      "name": "접이식 차량용 컵홀더 자동차 도어 물컵 거치대 실리콘 커버 논슬립, 레드, 1개",
+      "brand": "접이식",
+      "category": "living",
+      "url": "https://link.coupang.com/a/juca8ypaI8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "컵홀더"
+      ],
+      "latest_when": "2026-12-15T11:10"
+    },
     {
       "id": "ep37_cooling_mask",
       "name": "린제이 프리미엄 쿨 티트리 모델링 마스크팩 1kg",
@@ -1815,7 +1828,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-136",
+      "id": "_-_-137",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1842,7 +1855,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-138",
+      "id": "_-_-139",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -1959,7 +1972,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-147",
+      "id": "aura-ep12_-148",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2011,7 +2024,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-151",
+      "id": "aura-ep09_-152",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2126,19 +2139,6 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
-    },
-    {
-      "id": "kl31_car_cupholder",
-      "name": "접이식 차량용 컵홀더 자동차 도어 물컵 거치대 실리콘 커버 논슬립, 레드, 1개",
-      "brand": "접이식",
-      "category": "living",
-      "url": "https://link.coupang.com/a/juca8ypaI8",
-      "coupang": true,
-      "similar": false,
-      "keywords": [
-        "컵홀더"
-      ],
-      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
