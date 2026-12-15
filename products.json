@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 09:17",
+  "updated_at": "2026-12-15 09:26",
   "counts": {
-    "all": 179,
+    "all": 180,
     "mamecome": 3,
-    "beauty": 120,
+    "beauty": 121,
     "food": 26,
     "living": 30
   },
@@ -65,6 +65,19 @@
         "컵홀더"
       ],
       "latest_when": "2026-12-15T11:10"
+    },
+    {
+      "id": "kf23_pepper_grinder",
+      "name": "JYO 1+1 전동 자동 소금 후추 그라인더 스테인리스 굵기 조절 c타입 충전식, 2개, 30ml",
+      "brand": "JYO",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jud8aXOSPs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "후추"
+      ],
+      "latest_when": "2026-12-15T10:00"
     },
     {
       "id": "ep37_cooling_mask",
@@ -1828,7 +1841,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-137",
+      "id": "_-_-138",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1855,7 +1868,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-139",
+      "id": "_-_-140",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -1972,7 +1985,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-148",
+      "id": "aura-ep12_-149",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2024,7 +2037,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-152",
+      "id": "aura-ep09_-153",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2141,15 +2154,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "kf23_pepper_grinder",
-      "name": "JYO 1+1 전동 자동 소금 후추 그라인더 스테인리스 굵기 조절 c타입 충전식, 2개, 30ml",
-      "brand": "JYO",
-      "category": "food",
-      "url": "https://link.coupang.com/a/jud8aXOSPs",
+      "id": "ks50_nail_drill",
+      "name": "쥬위 젤 네일드릴 발톱 무좀 셀프 스케일링 손톱 큐티클제거 C타입 충전식 비트거치대+비트12종, 1개",
+      "brand": "쥬위",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jukTSaGhvo",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "후추"
+        "젤오프"
       ],
       "latest_when": ""
     },
