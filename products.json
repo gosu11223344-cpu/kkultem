@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 10:45",
+  "updated_at": "2026-12-15 11:01",
   "counts": {
-    "all": 182,
+    "all": 183,
     "mamecome": 3,
-    "beauty": 123,
+    "beauty": 124,
     "food": 26,
     "living": 30
   },
@@ -2191,6 +2191,19 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
+    },
+    {
+      "id": "ep36_rose_eye_patch",
+      "name": "헤이미쉬 불가리안 로즈 하이드로겔 아이패치",
+      "brand": "헤이미쉬",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/juugtiPvEq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "눈밑겔"
+      ],
+      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
