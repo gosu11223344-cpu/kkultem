@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 11:01",
+  "updated_at": "2026-12-15 11:04",
   "counts": {
     "all": 183,
     "mamecome": 3,
@@ -104,6 +104,19 @@
         "후추"
       ],
       "latest_when": "2026-12-15T10:00"
+    },
+    {
+      "id": "ep36_rose_eye_patch",
+      "name": "헤이미쉬 불가리안 로즈 하이드로겔 아이패치",
+      "brand": "헤이미쉬",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/juugtiPvEq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "눈밑겔"
+      ],
+      "latest_when": "2026-12-15T08:20"
     },
     {
       "id": "ep38_collagen_modeling_pack",
@@ -1880,7 +1893,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-141",
+      "id": "_-_-142",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1907,7 +1920,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-143",
+      "id": "_-_-144",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2024,7 +2037,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-152",
+      "id": "aura-ep12_-153",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2076,7 +2089,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-156",
+      "id": "aura-ep09_-157",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2191,19 +2204,6 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
-    },
-    {
-      "id": "ep36_rose_eye_patch",
-      "name": "헤이미쉬 불가리안 로즈 하이드로겔 아이패치",
-      "brand": "헤이미쉬",
-      "category": "beauty",
-      "url": "https://link.coupang.com/a/juugtiPvEq",
-      "coupang": true,
-      "similar": false,
-      "keywords": [
-        "눈밑겔"
-      ],
-      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
