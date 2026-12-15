@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15 11:04",
+  "updated_at": "2026-12-15 22:51",
   "counts": {
-    "all": 183,
+    "all": 184,
     "mamecome": 3,
     "beauty": 124,
     "food": 26,
-    "living": 30
+    "living": 31
   },
   "featured": [
     {
@@ -2204,6 +2204,19 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
+    },
+    {
+      "id": "kl32_sofa_shelf",
+      "name": "틈새 테이블 긴 책상 콘솔 책상 컴퓨터 책상 침대 옆 책상",
+      "brand": "틈새",
+      "category": "living",
+      "url": "https://link.coupang.com/a/ju7oQYmte8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "틈선반"
+      ],
+      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
