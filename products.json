@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 09:26",
+  "updated_at": "2026-12-15 10:33",
   "counts": {
-    "all": 180,
+    "all": 181,
     "mamecome": 3,
-    "beauty": 121,
+    "beauty": 122,
     "food": 26,
     "living": 30
   },
@@ -53,6 +53,19 @@
     }
   ],
   "items": [
+    {
+      "id": "ks50_nail_drill",
+      "name": "쥬위 젤 네일드릴 발톱 무좀 셀프 스케일링 손톱 큐티클제거 C타입 충전식 비트거치대+비트12종, 1개",
+      "brand": "쥬위",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jukTSaGhvo",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "젤오프"
+      ],
+      "latest_when": "2026-12-15T17:20"
+    },
     {
       "id": "kl31_car_cupholder",
       "name": "접이식 차량용 컵홀더 자동차 도어 물컵 거치대 실리콘 커버 논슬립, 레드, 1개",
@@ -1841,7 +1854,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-138",
+      "id": "_-_-139",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1868,7 +1881,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-140",
+      "id": "_-_-141",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -1985,7 +1998,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-149",
+      "id": "aura-ep12_-150",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2037,7 +2050,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-153",
+      "id": "aura-ep09_-154",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2154,15 +2167,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "ks50_nail_drill",
-      "name": "쥬위 젤 네일드릴 발톱 무좀 셀프 스케일링 손톱 큐티클제거 C타입 충전식 비트거치대+비트12종, 1개",
-      "brand": "쥬위",
+      "id": "ep38_collagen_modeling_pack",
+      "name": "메디플라워 모델링팩 콜라겐",
+      "brand": "메디플라워",
       "category": "beauty",
-      "url": "https://link.coupang.com/a/jukTSaGhvo",
+      "url": "https://link.coupang.com/a/jurdJb0I2u",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "젤오프"
+        "모델링"
       ],
       "latest_when": ""
     },
