@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 10:33",
+  "updated_at": "2026-12-15 10:41",
   "counts": {
-    "all": 181,
+    "all": 182,
     "mamecome": 3,
-    "beauty": 122,
+    "beauty": 123,
     "food": 26,
     "living": 30
   },
@@ -91,6 +91,19 @@
         "후추"
       ],
       "latest_when": "2026-12-15T10:00"
+    },
+    {
+      "id": "ep38_collagen_modeling_pack",
+      "name": "메디플라워 모델링팩 콜라겐",
+      "brand": "메디플라워",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jurdJb0I2u",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "모델링"
+      ],
+      "latest_when": "2026-12-15T08:10"
     },
     {
       "id": "ep37_cooling_mask",
@@ -1854,7 +1867,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-139",
+      "id": "_-_-140",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1881,7 +1894,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-141",
+      "id": "_-_-142",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -1998,7 +2011,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-150",
+      "id": "aura-ep12_-151",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2050,7 +2063,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-154",
+      "id": "aura-ep09_-155",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2167,15 +2180,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "ep38_collagen_modeling_pack",
-      "name": "메디플라워 모델링팩 콜라겐",
-      "brand": "메디플라워",
+      "id": "ks51_led_pouch",
+      "name": "루시아이 글램 LED 대용량 메이크업 박스 화장품 수납 거울, 1개, 블랙",
+      "brand": "루시아이",
       "category": "beauty",
-      "url": "https://link.coupang.com/a/jurdJb0I2u",
+      "url": "https://link.coupang.com/a/juoABD0wEu",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "모델링"
+        "조명함"
       ],
       "latest_when": ""
     },
