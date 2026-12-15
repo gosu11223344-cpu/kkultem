@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15 08:24",
+  "updated_at": "2026-12-15 09:17",
   "counts": {
-    "all": 178,
+    "all": 179,
     "mamecome": 3,
     "beauty": 120,
-    "food": 25,
+    "food": 26,
     "living": 30
   },
   "featured": [
@@ -2139,6 +2139,19 @@
         "쿠션"
       ],
       "latest_when": "2026-11-11T07:40"
+    },
+    {
+      "id": "kf23_pepper_grinder",
+      "name": "JYO 1+1 전동 자동 소금 후추 그라인더 스테인리스 굵기 조절 c타입 충전식, 2개, 30ml",
+      "brand": "JYO",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jud8aXOSPs",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "후추"
+      ],
+      "latest_when": ""
     },
     {
       "id": "ks45_hair_serum",
