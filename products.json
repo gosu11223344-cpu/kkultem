@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15 22:51",
+  "updated_at": "2026-12-15 23:21",
   "counts": {
-    "all": 184,
+    "all": 185,
     "mamecome": 3,
     "beauty": 124,
-    "food": 26,
+    "food": 27,
     "living": 31
   },
   "featured": [
@@ -53,6 +53,19 @@
     }
   ],
   "items": [
+    {
+      "id": "kl32_sofa_shelf",
+      "name": "틈새 테이블 긴 책상 콘솔 책상 컴퓨터 책상 침대 옆 책상",
+      "brand": "틈새",
+      "category": "living",
+      "url": "https://link.coupang.com/a/ju7oQYmte8",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "틈선반"
+      ],
+      "latest_when": "2026-12-16T20:20"
+    },
     {
       "id": "ks51_led_pouch",
       "name": "루시아이 글램 LED 대용량 메이크업 박스 화장품 수납 거울, 1개, 블랙",
@@ -1893,7 +1906,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-142",
+      "id": "_-_-143",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1920,7 +1933,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-144",
+      "id": "_-_-145",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2037,7 +2050,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-153",
+      "id": "aura-ep12_-154",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2089,7 +2102,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-157",
+      "id": "aura-ep09_-158",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2206,15 +2219,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "kl32_sofa_shelf",
-      "name": "틈새 테이블 긴 책상 콘솔 책상 컴퓨터 책상 침대 옆 책상",
-      "brand": "틈새",
-      "category": "living",
-      "url": "https://link.coupang.com/a/ju7oQYmte8",
+      "id": "kf24_magnetic_fridge_rack",
+      "name": "하이리브 냉장고 자석 선반 대형 주방 수납 1+1",
+      "brand": "하이리브",
+      "category": "food",
+      "url": "https://link.coupang.com/a/ju8mBGAWbY",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "틈선반"
+        "자석"
       ],
       "latest_when": ""
     },
