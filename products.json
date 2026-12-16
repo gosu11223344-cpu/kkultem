@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 23:21",
+  "updated_at": "2026-12-17 01:54",
   "counts": {
-    "all": 185,
+    "all": 186,
     "mamecome": 3,
-    "beauty": 124,
+    "beauty": 125,
     "food": 27,
     "living": 31
   },
@@ -65,6 +65,19 @@
         "틈선반"
       ],
       "latest_when": "2026-12-16T20:20"
+    },
+    {
+      "id": "kf24_magnetic_fridge_rack",
+      "name": "하이리브 냉장고 자석 선반 대형 주방 수납 1+1",
+      "brand": "하이리브",
+      "category": "food",
+      "url": "https://link.coupang.com/a/ju8mBGAWbY",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "자석"
+      ],
+      "latest_when": "2026-12-16T19:10"
     },
     {
       "id": "ks51_led_pouch",
@@ -1906,7 +1919,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-143",
+      "id": "_-_-144",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1933,7 +1946,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-145",
+      "id": "_-_-146",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2050,7 +2063,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-154",
+      "id": "aura-ep12_-155",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2102,7 +2115,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-158",
+      "id": "aura-ep09_-159",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2219,15 +2232,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "kf24_magnetic_fridge_rack",
-      "name": "하이리브 냉장고 자석 선반 대형 주방 수납 1+1",
-      "brand": "하이리브",
-      "category": "food",
-      "url": "https://link.coupang.com/a/ju8mBGAWbY",
+      "id": "ks52_magnetic_lash",
+      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
+      "brand": "내추럴",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ju7wsoc5gy",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "자석"
+        "딸깍눈"
       ],
       "latest_when": ""
     },
