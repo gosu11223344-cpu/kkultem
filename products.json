@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 01:54",
+  "updated_at": "2026-12-17 05:10",
   "counts": {
-    "all": 186,
+    "all": 187,
     "mamecome": 3,
     "beauty": 125,
     "food": 27,
-    "living": 31
+    "living": 32
   },
   "featured": [
     {
@@ -53,6 +53,19 @@
     }
   ],
   "items": [
+    {
+      "id": "ks52_magnetic_lash",
+      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
+      "brand": "내추럴",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ju7wsoc5gy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "딸깍눈"
+      ],
+      "latest_when": "2026-12-17T17:20"
+    },
     {
       "id": "kl32_sofa_shelf",
       "name": "틈새 테이블 긴 책상 콘솔 책상 컴퓨터 책상 침대 옆 책상",
@@ -1919,7 +1932,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-144",
+      "id": "_-_-145",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1946,7 +1959,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-146",
+      "id": "_-_-147",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2063,7 +2076,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-155",
+      "id": "aura-ep12_-156",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2115,7 +2128,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-159",
+      "id": "aura-ep09_-160",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2232,15 +2245,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "ks52_magnetic_lash",
-      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
-      "brand": "내추럴",
-      "category": "beauty",
-      "url": "https://link.coupang.com/a/ju7wsoc5gy",
+      "id": "kl33_mirror_waterstain",
+      "name": "샤워부스 물때제거 스펀지 욕실 듀얼크린블럭 유리 백화제거 유막 석회 청소 위시오",
+      "brand": "샤워부스",
+      "category": "living",
+      "url": "https://link.coupang.com/a/jxnUE9sU44",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "딸깍눈"
+        "물얼룩"
       ],
       "latest_when": ""
     },
