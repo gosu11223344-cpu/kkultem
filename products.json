@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 05:10",
+  "updated_at": "2026-12-17 14:59",
   "counts": {
-    "all": 187,
+    "all": 193,
     "mamecome": 3,
-    "beauty": 125,
+    "beauty": 131,
     "food": 27,
     "living": 32
   },
@@ -54,17 +54,59 @@
   ],
   "items": [
     {
-      "id": "ks52_magnetic_lash",
-      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
-      "brand": "내추럴",
+      "id": "samsung-z-fold6_fallback",
+      "name": "삼성 갤럭시 Z 폴드6 자급제",
+      "brand": "삼성",
       "category": "beauty",
-      "url": "https://link.coupang.com/a/ju7wsoc5gy",
+      "url": "https://www.coupang.com/np/search?q=갤럭시+Z+폴드6+자급제",
       "coupang": true,
       "similar": false,
-      "keywords": [
-        "딸깍눈"
-      ],
-      "latest_when": "2026-12-17T17:20"
+      "keywords": [],
+      "latest_when": "2026-12-17T20:34"
+    },
+    {
+      "id": "samsung-bespoke-ai-combo_fallback",
+      "name": "삼성 비스포크 AI 콤보 WD25DB8995BZ",
+      "brand": "삼성",
+      "category": "beauty",
+      "url": "https://www.coupang.com/np/search?q=삼성+WD25DB8995BZ",
+      "coupang": true,
+      "similar": false,
+      "keywords": [],
+      "latest_when": "2026-12-17T19:13"
+    },
+    {
+      "id": "cuckoo-masterchef-ih_fallback",
+      "name": "쿠쿠 트윈프레셔 CRP-LHTR0610FWM",
+      "brand": "쿠쿠",
+      "category": "beauty",
+      "url": "https://www.coupang.com/np/search?q=쿠쿠+CRP-LHTR0610FWM",
+      "coupang": true,
+      "similar": false,
+      "keywords": [],
+      "latest_when": "2026-12-17T11:52"
+    },
+    {
+      "id": "lg-ultragear-32gs95ue_28sx7b3ekoq",
+      "name": "LG 울트라기어 32GS95UE",
+      "brand": "LG",
+      "category": "beauty",
+      "url": "https://www.coupang.com/np/search?q=LG+32GS95UE",
+      "coupang": true,
+      "similar": false,
+      "keywords": [],
+      "latest_when": "2026-12-17T10:50"
+    },
+    {
+      "id": "lg-cordzero-a9x_fallback",
+      "name": "LG 코드제로 A9X AO9571WKT",
+      "brand": "LG",
+      "category": "beauty",
+      "url": "https://www.coupang.com/np/search?q=LG+코드제로+A9X",
+      "coupang": true,
+      "similar": false,
+      "keywords": [],
+      "latest_when": "2026-12-17T09:50"
     },
     {
       "id": "kl32_sofa_shelf",
@@ -1932,7 +1974,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-145",
+      "id": "_-_-149",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -1959,7 +2001,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-147",
+      "id": "_-_-151",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2076,7 +2118,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-156",
+      "id": "aura-ep12_-160",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2128,7 +2170,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-160",
+      "id": "aura-ep09_-164",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2245,6 +2287,19 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
+      "id": "ep40_truffle_mist",
+      "name": "달바 화이트 트러플 미스트 세럼",
+      "brand": "달바",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jxW4w5gS4G",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "미스트광"
+      ],
+      "latest_when": ""
+    },
+    {
       "id": "kl33_mirror_waterstain",
       "name": "샤워부스 물때제거 스펀지 욕실 듀얼크린블럭 유리 백화제거 유막 석회 청소 위시오",
       "brand": "샤워부스",
@@ -2254,6 +2309,19 @@
       "similar": false,
       "keywords": [
         "물얼룩"
+      ],
+      "latest_when": ""
+    },
+    {
+      "id": "ks52_magnetic_lash",
+      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
+      "brand": "내추럴",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/ju7wsoc5gy",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "딸깍눈"
       ],
       "latest_when": ""
     },
