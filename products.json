@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 14:59",
+  "updated_at": "2026-12-20 04:45",
   "counts": {
-    "all": 193,
+    "all": 192,
     "mamecome": 3,
-    "beauty": 131,
+    "beauty": 130,
     "food": 27,
     "living": 32
   },
@@ -54,48 +54,39 @@
   ],
   "items": [
     {
-      "id": "samsung-z-fold6_fallback",
-      "name": "삼성 갤럭시 Z 폴드6 자급제",
-      "brand": "삼성",
+      "id": "ks52_magnetic_lash",
+      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
+      "brand": "내추럴",
       "category": "beauty",
-      "url": "https://www.coupang.com/np/search?q=갤럭시+Z+폴드6+자급제",
+      "url": "https://link.coupang.com/a/ju7wsoc5gy",
       "coupang": true,
       "similar": false,
-      "keywords": [],
-      "latest_when": "2026-12-17T20:34"
+      "keywords": [
+        "딸깍눈"
+      ],
+      "latest_when": "2026-12-20T17:20"
     },
     {
-      "id": "samsung-bespoke-ai-combo_fallback",
-      "name": "삼성 비스포크 AI 콤보 WD25DB8995BZ",
-      "brand": "삼성",
-      "category": "beauty",
-      "url": "https://www.coupang.com/np/search?q=삼성+WD25DB8995BZ",
-      "coupang": true,
-      "similar": false,
-      "keywords": [],
-      "latest_when": "2026-12-17T19:13"
-    },
-    {
-      "id": "cuckoo-masterchef-ih_fallback",
-      "name": "쿠쿠 트윈프레셔 CRP-LHTR0610FWM",
-      "brand": "쿠쿠",
-      "category": "beauty",
-      "url": "https://www.coupang.com/np/search?q=쿠쿠+CRP-LHTR0610FWM",
-      "coupang": true,
-      "similar": false,
-      "keywords": [],
-      "latest_when": "2026-12-17T11:52"
-    },
-    {
-      "id": "lg-ultragear-32gs95ue_28sx7b3ekoq",
-      "name": "LG 울트라기어 32GS95UE",
+      "id": "lg-styler-sc5g_fallback",
+      "name": "LG 올 뉴 스타일러 SC5GMR80A",
       "brand": "LG",
       "category": "beauty",
-      "url": "https://www.coupang.com/np/search?q=LG+32GS95UE",
+      "url": "https://www.coupang.com/np/search?q=LG+스타일러+SC5GMR80A",
       "coupang": true,
       "similar": false,
       "keywords": [],
-      "latest_when": "2026-12-17T10:50"
+      "latest_when": "2026-12-19T19:40"
+    },
+    {
+      "id": "apple-macbook-air-m4_fallback",
+      "name": "Apple 맥북 에어 13 M4",
+      "brand": "Apple",
+      "category": "beauty",
+      "url": "https://www.coupang.com/np/search?q=맥북+에어+M4+13",
+      "coupang": true,
+      "similar": false,
+      "keywords": [],
+      "latest_when": "2026-12-19T07:45"
     },
     {
       "id": "lg-cordzero-a9x_fallback",
@@ -106,7 +97,20 @@
       "coupang": true,
       "similar": false,
       "keywords": [],
-      "latest_when": "2026-12-17T09:50"
+      "latest_when": "2026-12-18T07:45"
+    },
+    {
+      "id": "ep40_truffle_mist",
+      "name": "달바 화이트 트러플 미스트 세럼",
+      "brand": "달바",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jxW4w5gS4G",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "미스트광"
+      ],
+      "latest_when": "2026-12-17T08:10"
     },
     {
       "id": "kl32_sofa_shelf",
@@ -2287,15 +2291,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "ep40_truffle_mist",
-      "name": "달바 화이트 트러플 미스트 세럼",
-      "brand": "달바",
+      "id": "ks54_electric_foot_file",
+      "name": "페이스팩토리 UV 충전형 전동 발각질제거기, 혼합색상, FF-17",
+      "brand": "페이스팩토리",
       "category": "beauty",
-      "url": "https://link.coupang.com/a/jxW4w5gS4G",
+      "url": "https://link.coupang.com/a/jxmgcDDIMC",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "미스트광"
+        "굳은살"
       ],
       "latest_when": ""
     },
@@ -2309,19 +2313,6 @@
       "similar": false,
       "keywords": [
         "물얼룩"
-      ],
-      "latest_when": ""
-    },
-    {
-      "id": "ks52_magnetic_lash",
-      "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
-      "brand": "내추럴",
-      "category": "beauty",
-      "url": "https://link.coupang.com/a/ju7wsoc5gy",
-      "coupang": true,
-      "similar": false,
-      "keywords": [
-        "딸깍눈"
       ],
       "latest_when": ""
     },
