@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 04:48",
+  "updated_at": "2026-12-20 04:50",
   "counts": {
-    "all": 193,
+    "all": 194,
     "mamecome": 3,
     "beauty": 131,
-    "food": 27,
+    "food": 28,
     "living": 32
   },
   "featured": [
@@ -53,6 +53,19 @@
     }
   ],
   "items": [
+    {
+      "id": "ks55_eyebrow_trimmer",
+      "name": "로니아 전동 눈썹 잔털 정리기 기계 휴대용, 1개, 크림 화이트",
+      "brand": "로니아",
+      "category": "beauty",
+      "url": "https://link.coupang.com/a/jxqetNA0qq",
+      "coupang": true,
+      "similar": false,
+      "keywords": [
+        "잔털"
+      ],
+      "latest_when": "2026-12-21T07:45"
+    },
     {
       "id": "ks52_magnetic_lash",
       "name": "내추럴 자석속눈썹 자연컬 노글루 원터치 데일리 셀프 부분가닥 마그네틱 럭키레쉬 셀프연장",
@@ -1991,7 +2004,7 @@
       "latest_when": "2026-11-17T19:40"
     },
     {
-      "id": "_-_-150",
+      "id": "_-_-151",
       "name": "메디큐브 콜라겐 나이트 랩핑마스크",
       "brand": "메디큐브",
       "category": "beauty",
@@ -2018,7 +2031,7 @@
       "latest_when": "2026-11-16T19:40"
     },
     {
-      "id": "_-_-152",
+      "id": "_-_-153",
       "name": "언리시아 새틴 웨어 헬시 그린 쿠션 파운데이션",
       "brand": "언리시아",
       "category": "beauty",
@@ -2135,7 +2148,7 @@
       "latest_when": "2026-11-14T19:40"
     },
     {
-      "id": "aura-ep12_-161",
+      "id": "aura-ep12_-162",
       "name": "페리페라 잉크 필오프 립 스테인",
       "brand": "페리페라",
       "category": "beauty",
@@ -2187,7 +2200,7 @@
       "latest_when": "2026-11-14T07:40"
     },
     {
-      "id": "aura-ep09_-165",
+      "id": "aura-ep09_-166",
       "name": "헤라 에어리 파우더 프라이머",
       "brand": "헤라",
       "category": "beauty",
@@ -2304,15 +2317,15 @@
       "latest_when": "2026-11-11T07:40"
     },
     {
-      "id": "ks55_eyebrow_trimmer",
-      "name": "로니아 전동 눈썹 잔털 정리기 기계 휴대용, 1개, 크림 화이트",
-      "brand": "로니아",
-      "category": "beauty",
-      "url": "https://link.coupang.com/a/jxqetNA0qq",
+      "id": "kf25_microwave_cover",
+      "name": "존글로벌 전자레인지 더 촉촉 푸드 커버",
+      "brand": "존글로벌",
+      "category": "food",
+      "url": "https://link.coupang.com/a/jvNdGydbQO",
       "coupang": true,
       "similar": false,
       "keywords": [
-        "잔털"
+        "스팀돔"
       ],
       "latest_when": ""
     },
