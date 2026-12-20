@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 04:50",
+  "updated_at": "2026-12-20 23:04",
   "counts": {
     "all": 194,
     "mamecome": 3,
@@ -11,8 +11,16 @@
     {
       "id": "mamecome-bottle",
       "name": "마미꼬미 프리미엄 실리콘 젖병 240ml",
-      "badge": "자사 브랜드 · 대표상품",
-      "subtitle": "유륜 밀착 실리콘 젖꼭지 · 6.5cm 와이드 입구 · 국내 제작",
+      "badge": "대표 상품 · 국내 제작",
+      "subtitle": "유륜 밀착 실리콘 젖꼭지 · 6.5cm 와이드 입구 · 이중 공기밸브",
+      "price": "39,900원 · 무료배송",
+      "rating": "★ 4.91 · 구매후기 690+",
+      "image": "assets/prod_bottle.jpg",
+      "highlights": [
+        "100% 플래티넘 실리콘 올인원",
+        "6.5cm 와이드 입구 · 손세척",
+        "이중 공기밸브"
+      ],
       "naver_url": "https://smartstore.naver.com/mamecellmall/products/4807867652",
       "coupang_url": "https://link.coupang.com/a/iGdJj8j8km",
       "keywords": [
@@ -27,7 +35,14 @@
       "id": "mamecome-nipple",
       "name": "마미꼬미 울트라 소프트 실리콘 젖꼭지 (니플)",
       "badge": "호환 젖꼭지",
-      "subtitle": "부드러운 유륜형 실리콘 니플 단계별 선택",
+      "subtitle": "부드러운 유륜형 실리콘 니플 S·M·L·XL 단계별 선택",
+      "price": "11,900원",
+      "rating": "S·M·L·XL 단계별 선택",
+      "image": "assets/prod_nipple.jpg",
+      "highlights": [
+        "엄마 유륜 촉감 실리콘",
+        "240ml 마미꼬미 젖병 전용 호환"
+      ],
       "naver_url": "https://smartstore.naver.com/mamecellmall/products/4807867652",
       "coupang_url": "https://link.coupang.com/a/iGdJkeAiZw",
       "keywords": [
@@ -41,7 +56,14 @@
       "id": "mamecome-plate",
       "name": "마미꼬미 실리콘 흡착식판 모음전",
       "badge": "이유식·유아식",
-      "subtitle": "강력 흡착 실리콘 식판 (미니 식판 수저 포함 / 얌얌 베어 흡착식판)",
+      "subtitle": "강력 흡착 실리콘 식판 (미니 식판 수저 포함 / 얌얌 베어 수저 미포함)",
+      "price": "19,900원 ~ 39,900원",
+      "rating": "★ 4.8 · 구매후기 188+",
+      "image": "assets/prod_plate.jpg",
+      "highlights": [
+        "강력 흡착 실리콘 식판",
+        "미니 식판(수저 포함) / 얌얌 베어(수저 미포함)"
+      ],
       "naver_url": "https://smartstore.naver.com/mamecellmall/products/4800077454",
       "coupang_url": null,
       "keywords": [
